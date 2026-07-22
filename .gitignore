@@ -1,0 +1,20 @@
+# Configuración con contraseñas
+db.properties
+config/db.properties
+
+# Archivos compilados
+build/
+dist/
+target/
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# Tomcat
+*.war
